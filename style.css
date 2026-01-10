@@ -1019,6 +1019,7 @@ body {
 @media (max-width: 768px) {
   .project-card-container {
     grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
   }
   .project-card-image {
     justify-content: center;
@@ -1034,13 +1035,15 @@ body {
   .project-card {
     display: flex;
     flex-direction: column;
+    height: auto;
   }
   .project-card-image {
     height: 140px;
   }
 
   .project-card-info {
-    padding: 15px;
+    padding: 20px;
+    text-align: left;
   }
   .project-card-image {
     order: 1;
@@ -1049,6 +1052,7 @@ body {
   .project-card-info {
     order: 2;
   }
+
   .project-card-tech span {
     font-size: 0.7rem;
   }
@@ -1238,6 +1242,7 @@ body {
 @media (max-width: 700px) {
   .contact-container {
     grid-template-columns: 1fr;
+    padding: 0 1%;
     text-align: center;
   }
 
@@ -1255,7 +1260,7 @@ body {
     font-size: 0.9rem;
   }
   .contact-bottom p {
-    font-size: 1.1rem;
+    font-size: 0.9rem;
   }
   footer p {
     font-size: 1rem;
