@@ -5,7 +5,7 @@
 ---
 
 ## 🌐 Live Demo
-[View Live Portfolio](https://umutileri.github.io/419-Final-Project-Umut--leri-Portfolio/)
+[View Live Portfolio](https://umutileri-portfolio-ceit419.netlify.app/)
 
 ---
 
