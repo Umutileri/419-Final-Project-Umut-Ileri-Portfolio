@@ -238,11 +238,11 @@ body {
 }
 
 .hero-main-title {
-  font-size: 6rem;
+  font-size: 6.5rem;
   line-height: 1.1;
   white-space: nowrap;
   overflow: hidden;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
   display: inline-block;
 }
 
