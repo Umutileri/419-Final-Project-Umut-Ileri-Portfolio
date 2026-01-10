@@ -23,7 +23,7 @@ html {
 body {
   min-height: 100vh;
 }
-/* NAVBAR*/
+
 #goals {
   scroll-margin-top: 10rem;
 }
@@ -36,6 +36,7 @@ body {
 #home {
   scroll-margin-top: 1.5rem !important;
 }
+/* NAVBAR*/
 .navbar {
   display: flex;
   padding: 25px 10%;
@@ -88,6 +89,7 @@ body {
 #menu-check {
   display: none;
 }
+
 .navbar-menu {
   display: none;
 }
@@ -109,6 +111,19 @@ body {
   border-bottom: 1px solid var(--primary-red);
   padding-bottom: 4px;
 }
+.menu-close {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 5;
+}
+#menu-check:checked ~ .menu-close {
+  display: block;
+}
+
 /* navbar mobilde iken menü*/
 @media (max-width: 768px) {
   .navbar {
@@ -155,6 +170,10 @@ body {
     width: 100%;
     text-align: center;
     padding: 15px 0;
+  }
+  .navbar-links li {
+    position: relative;
+    z-index: 10;
   }
   .navbar::after {
     display: none;
