@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Umut İleri Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=keyboard_arrow_down"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Geist:wght@100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar" id="navbar">
+        <div class="logo">Umut İleri.</div>
+
+        <input type="checkbox" id="menu-check" />
+
+        <label for="menu-check" class="navbar-menu">
+          <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <ul class="navbar-links">
+          <li><a href="#navbar" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#techstack">Tech Stack</a></li>
+          <li><a href="#goals">Goals</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero-container">
+        <div class="hero-content">
+          <h3 class="hero-welcome">Welcome!</h3>
+          <h1 class="hero-main-title">I'm Umut İleri</h1>
+          <p class="hero-subtitle">
+            Computer Education & Instructional Technology Student
+          </p>
+        </div>
+        <div class="hero-image">
+          <img src="images/umut.png" alt="Umut İleri" class="profile-circle" />
+        </div>
+      </section>
+      <section id="about" class="about-container">
+        <div class="about-inner">
+          <img
+            src="images/umut-roma.jpeg"
+            alt="Umut İleri Roma"
+            class="illustration-float"
+          />
+
+          <div class="about-text-content">
+            <h2 class="about-title">About <span>Me</span></h2>
+            <p class="about-p">
+              I am a third-year Computer Education and Instructional Technology
+              student at Middle East Technical University, with a strong
+              interest in software development and web technologies. My academic
+              background focuses on integrating technology into education, and I
+              enjoy working on projects that combine educational perspectives
+              with technical solutions. I am particularly interested in
+              developing web-based applications and continuously improving my
+              skills through hands-on practice.
+            </p>
+            <div class="skills-table">
+              <table class="modern-skills-table">
+                <thead>
+                  <tr>
+                    <th>Skill Name</th>
+                    <th>Tools & Tech</th>
+                    <th>Level</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Web Design</strong></td>
+                    <td>HTML5, CSS3, Bootstrap 5</td>
+                    <td><span class="skill-tag high">Advanced</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Development</strong></td>
+                    <td>JavaScript, Basic Backend</td>
+                    <td><span class="skill-tag mid">Intermediate</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Design Tools</strong></td>
+                    <td>Figma, Canva</td>
+                    <td><span class="skill-tag mid">Intermediate</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Version Control</strong></td>
+                    <td>Git, GitHub</td>
+                    <td><span class="skill-tag high">Advanced</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <a href="#education" class="btn btn-education"
+              >EDUCATION <i class="fa-solid fa-circle-arrow-down"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section id="education" class="edu-section">
+        <div class="edu-header">
+          <h2 class="edu-title-text">
+            <i class="fa-solid fa-graduation-cap"></i>Education
+          </h2>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <div class="timeline-item left">
+            <div class="timeline-dot"></div>
+            <div class="edu-card">
+              <img
+                src="images/odtü-logo.png"
+                alt="METU"
+                class="card-logo card-logo-odtü"
+              />
+              <div class="card-body">
+                <h3 class="edu-dept">
+                  Computer Education and Instructional Technology
+                </h3>
+                <p class="details">2021 – Present | GPA: 3.40 / 4.00</p>
+                <p class="edu-p">
+                  Focused on educational technologies, web design, and software
+                  development.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item right">
+            <div class="timeline-dot"></div>
+            <div class="edu-card">
+              <img
+                src="images/logo-unisa-png.png"
+                alt="Salerno"
+                class="card-logo"
+              />
+              <div class="card-body">
+                <h3 class="edu-dept">Erasmus+ Exchange Program</h3>
+                <p class="details">February 2025 – July 2025</p>
+                <p class="edu-p">
+                  Focusing on software-oriented courses in an international
+                  environment.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="certificates-area">
+          <h2 class="cert-title">Certificates & Courses</h2>
+          <div class="cert-grid">
+            <div class="cert-box">
+              <i class="fa-solid fa-language cert-icon"></i>
+              <p class="cert-name">Italian Language Certificate - Level A1</p>
+              <p class="cert-company">University of Salerno</p>
+            </div>
+
+            <div class="cert-box">
+              <i class="fa-solid fa-code cert-icon"></i>
+              <p class="cert-name">Introduction to Software Development Path</p>
+              <p class="cert-company">Patika.dev | METU Software Path</p>
+            </div>
+
+            <div class="cert-box">
+              <i class="fa-solid fa-server cert-icon"></i>
+              <p class="cert-name">Creating Virtual Machines with VirtualBox</p>
+              <p class="cert-company">Techcareer.net</p>
+            </div>
+
+            <div class="cert-box">
+              <i class="fa-brands fa-github cert-icon"></i>
+              <p class="cert-name">Git and GitHub Training</p>
+              <p class="cert-company">Techcareer.net</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="techstack" class="tech-section">
+        <div class="tech-header">
+          <h2 class="tech-title"><span>Tech</span> Stack</h2>
+          <p class="tech-p">
+            Technologies and tools I use for web design and software
+            development.
+          </p>
+        </div>
+        <div class="tech-container">
+          <div class="tech-card" style="background-color: #e34c262e">
+            <i class="fa-brands fa-html5" style="color: #e34c26"></i>
+            <h3 class="tech-card-h3">HTML 5</h3>
+            <p class="tech-card-p">
+              Structure all web pages and organize content semantically.
+            </p>
+          </div>
+          <div class="tech-card" style="background-color: #264ce435">
+            <i class="fa-brands fa-css3-alt" style="color: #264de4"></i>
+            <h3 class="tech-card-h3">CSS 3</h3>
+            <p class="tech-card-p">
+              Structure all web pages and organize content semantically.
+            </p>
+          </div>
+          <div class="tech-card" style="background-color: #8212fa38">
+            <i class="fa-brands fa-bootstrap" style="color: #8312fa"></i>
+            <h3 class="tech-card-h3">Bootstrap 5</h3>
+            <p class="tech-card-p">
+              Structure all web pages and organize content semantically.
+            </p>
+          </div>
+          <div class="tech-card" style="background-color: #f7de1e45">
+            <i class="fa-brands fa-js" style="color: #f7df1e"></i>
+            <h3 class="tech-card-h3">JavaScript</h3>
+            <p class="tech-card-p">
+              Structure all web pages and organize content semantically.
+            </p>
+          </div>
+          <div
+            class="tech-card"
+            style="background-color: rgba(128, 128, 128, 0.204)"
+          >
+            <i class="fa-solid fa-font-awesome" style="color: grey"></i>
+            <h3 class="tech-card-h3">FontAwesome Icons</h3>
+            <p class="tech-card-p">
+              Structure all web pages and organize content semantically.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="goals" class="career-goals">
+        <h2 class="goals-header">Career <span>Goals</span></h2>
+        <div class="career-grid">
+          <div class="career-card">
+            <i class="fa-solid fa-code"></i>
+            <h3 class="career-card-h3">
+              Advanced <span>JavaScript Skills</span>
+            </h3>
+            <p class="career-card-p">
+              Improve my proficiency in JavaScript by building interactive and
+              dynamic web applications.
+            </p>
+          </div>
+          <div class="career-card">
+            <i class="fa-solid fa-pen-nib"></i>
+            <h3 class="career-card-h3">
+              <span>UX/UI Design</span> Development
+            </h3>
+            <p class="career-card-p">
+              Enhance my UX/UI design skills using tools such as Figma to create
+              more usercentered and visually effective designs
+            </p>
+          </div>
+          <div class="career-card">
+            <i class="fa-solid fa-database"></i>
+            <h3 class="career-card-h3">
+              <span>Backend Development</span> Fundamentals
+            </h3>
+            <p class="career-card-p">
+              Start learning backend development concepts to better understand
+              full-stack web application development.
+            </p>
+          </div>
+        </div>
+        <p class="career-description-p">
+          These goals reflect my intention to grow as a well-rounded web
+          developer by strengthening both my technical and design skills. In the
+          short term, I aim to focus on frontend development and UX/UI design,
+          while gradually building a foundation in backend technologies to
+          support full-stack development in the future.
+        </p>
+      </section>
+      <section id="projects" class="my-projects">
+        <div class="project-header">
+          <h2 class="project-header-h2">My <span>Projects</span></h2>
+          <div class="project-header-p">
+            A selection of projects that reflect my experience in web design and
+            software development.
+          </div>
+        </div>
+        <div class="project-card-container">
+          <div class="project-card">
+            <div class="project-card-image">
+              <img src="images/project7.jpg" alt="project 1 image" />
+            </div>
+            <div class="project-card-info">
+              <h3 class="project-card-h3">E-Commerce Website</h3>
+              <p class="project-card-p">
+                This repository contains the static front end structure
+                (HTML/CSS/ Bootstrap) for a modern e-commerce website, developed
+                as a foundational project during a Full Stack Web Development
+                course.
+              </p>
+              <div class="project-card-tech">
+                <span>HTML 5</span>
+                <span>CSS 3</span>
+                <span>Bootstrap 5</span>
+                <span>Font Awesome</span>
+              </div>
+              <a
+                href="https://umutileri.github.io/ECommerce-Bootstrap-Layout/"
+                class="project-card-i"
+                target="_blank"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-card-info">
+              <h3 class="project-card-h3">Puer Management (Frontend)</h3>
+              <h4 class="project-card-h4">
+                My Role: Frontend development and UI implementation
+              </h4>
+              <p class="project-card-p">
+                A web based project management platform designed for university
+                group projects and fair peer evaluation.
+              </p>
+              <div class="project-card-tech">
+                <span>HTML 5</span>
+                <span>CSS 3</span>
+                <span>Bootstrap 5</span>
+                <span>JavaScript</span>
+              </div>
+              <a
+                href="https://umutileri.github.io/onepage/"
+                class="project-card-i"
+                target="_blank"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+            <div class="project-card-image">
+              <img src="images/project-2jpg.jpg" alt="Project 2 image" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact-section">
+        <div class="contact-header">
+          <h2 class="contact-header-h2">Get in touch</h2>
+          <p class="contact-header-p">
+            What s next? Feel free to reach out if you re looking for a frontend
+            developer, have a question, or simply want to connect.
+          </p>
+        </div>
+        <div class="contact-container">
+          <div class="contact-form">
+            <form>
+              <input type="text" placeholder="Your Name:" required />
+              <input type="email" placeholder="Your Email:" required />
+              <textarea placeholder="Your Message:" required></textarea>
+              <button type="submit" class="submit-btn">
+                <i class="fa-regular fa-paper-plane"></i><span>Send</span>
+              </button>
+            </form>
+          </div>
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <a
+                href="mailto:ileri.umut2@gmail.com"
+                target="_blank"
+                class="contact-link"
+              >
+                <i class="fa-solid fa-envelope"></i>
+
+                <p class="contact-item-p">ileri.umut2@gmail.com</p>
+              </a>
+            </div>
+            <div class="contact-info-item">
+              <a
+                href="https://wa.me/905459112944"
+                target="_blank"
+                class="contact-link"
+              >
+                <i class="fa-solid fa-phone"></i>
+                <p class="contact-item-p">+90 545 911 29 44</p>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-bottom">
+          <p class="contact-bottom-p">
+            You may also find me on these platforms
+          </p>
+          <div class="contact-icons">
+            <a href="https://www.linkedin.com/in/umutileri/" target="_blank"
+              ><i class="fa-brands fa-square-linkedin"></i
+            ></a>
+            <a href="https://github.com/Umutileri" target="_blank"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a href="https://figma.com/@umutileri" target="_blank"
+              ><i class="fa-brands fa-square-figma"></i
+            ></a>
+          </div>
+        </div>
+        <a href="#navbar" class="scroll-top-btn">
+          <i class="fa-solid fa-angle-up"></i>
+        </a>
+      </section>
+
+      <footer>
+        <p>@2025 <span>Umut İleri</span></p>
+      </footer>
+    </main>
+  </body>
+</html>
