@@ -50,3 +50,6 @@
 .contact-actions>a:not(.button){display:inline-flex;align-items:center;gap:10px}
 .contact-actions .button-light{gap:11px}
 @media(max-width:700px){.profile-photo-wrap{height:240px}.profile-socials{flex-wrap:wrap}.profile-socials a{flex:1;justify-content:center}.profile-panel{max-width:100%}}
+
+/* Editorial spacing after removing the hero role eyebrow */
+.hero-kicker{margin-top:0}
