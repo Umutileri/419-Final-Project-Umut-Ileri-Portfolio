@@ -35,3 +35,9 @@ menuToggle?.addEventListener("click", () => {
 
 mobileNav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMobileNav));
 document.querySelector("#year").textContent = new Date().getFullYear();
+
+
+// Render the small set of interface icons used throughout the portfolio.
+if (window.lucide) {
+  window.lucide.createIcons({ attrs: { "stroke-width": 1.7 } });
+}
