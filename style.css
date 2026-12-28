@@ -224,3 +224,58 @@
 .hero-copy{max-width:790px}
 @media(max-width:900px){.hero-orbit{width:54vw;right:-12%;opacity:.75}}
 @media(max-width:700px){.hero-orbit{width:78vw;right:-35%;top:42%;opacity:.48}}
+
+
+/* Hero refinement — tighter top rhythm, balanced headline, restrained orbital */
+.hero{
+  min-height:calc(100svh - 76px);
+  padding-top:24px;
+  padding-bottom:22px;
+  justify-content:initial;
+}
+.hero-grid{
+  min-height:0;
+  flex:1;
+  display:flex;
+  align-items:center;
+}
+.hero-copy{
+  width:min(100%,900px);
+  max-width:900px;
+  padding:26px 0 34px;
+}
+.hero h1{
+  max-width:900px;
+  font-size:clamp(3.35rem,6.15vw,5.7rem);
+  line-height:.98;
+  letter-spacing:-.078em;
+}
+.hero-description{max-width:510px;margin-top:23px}
+.hero-bottomline{margin-top:16px}
+.hero-orbit{
+  width:min(43vw,560px);
+  right:-1.5%;
+  top:51%;
+  opacity:.88;
+}
+.orbit-arc{
+  stroke:color-mix(in srgb,var(--accent) 48%,transparent);
+  stroke-width:1;
+}
+.orbit-point-halo{opacity:.38}
+.orbit-point{fill:#f7edff}
+@media(max-width:900px){
+  .hero{min-height:calc(100svh - 76px);padding-top:18px}
+  .hero-copy{max-width:760px}
+  .hero h1{font-size:clamp(3.1rem,7vw,5rem)}
+  .hero-orbit{width:48vw;right:-9%;opacity:.65}
+}
+@media(max-width:700px){
+  .hero{min-height:auto;padding-top:18px;padding-bottom:20px}
+  .hero-grid{display:block;flex:none}
+  .hero-copy{padding:38px 0 24px}
+  .hero h1{font-size:clamp(3rem,12vw,4.4rem);line-height:1}
+  .hero-description{max-width:92%;margin-top:20px}
+  .hero-orbit{width:76vw;right:-36%;top:43%;opacity:.4}
+  .hero-bottomline{margin-top:24px}
+}
