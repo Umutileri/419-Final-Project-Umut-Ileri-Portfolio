@@ -31,3 +31,22 @@
 .about-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:900px){.education-card{padding:18px;gap:14px}.education-location{margin-left:auto}.jotform-experience{padding:22px}}
 @media(max-width:700px){.education-card{min-height:130px;align-items:center}.university-mark{width:54px;height:54px}.education-location{display:none}.jotform-experience{padding:20px 17px}.jotform-brandline{align-items:flex-start;flex-direction:column;gap:9px}.jotform-experience .experience-title-row{align-items:flex-start;flex-direction:column;gap:5px}.about-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Profile card and contact refinements */
+.hero-meta:empty{display:none}
+.profile-panel{padding:20px}
+.profile-photo-wrap{height:220px;margin:18px 0 17px;background:var(--surface-soft);display:flex;align-items:center;justify-content:center}
+.profile-photo{width:100%;height:100%;object-fit:contain;object-position:center;padding:8px;filter:none}
+.profile-index{font:500 .58rem var(--mono);letter-spacing:.08em;color:var(--subtle);white-space:nowrap}
+.profile-socials{display:flex;align-items:center;gap:8px;margin-top:18px;padding-top:15px;border-top:1px solid var(--line)}
+.profile-socials a{display:inline-flex;align-items:center;gap:7px;padding:8px 10px;border:1px solid var(--line);border-radius:3px;color:var(--muted);font-size:.65rem;transition:color .2s,border-color .2s,background .2s}
+.profile-socials a:hover{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+.profile-socials i,.contact-actions i{width:14px;height:14px;stroke-width:1.8}
+.profile-panel .panel-bottom{margin-top:15px}
+.jotform-experience .experience-note{max-width:720px}
+.jotform-experience .experience-company{margin:0;color:var(--accent);font-size:.7rem;font-weight:600}
+.jotform-experience .experience-title-row{align-items:baseline}
+.contact-actions>a:not(.button){display:inline-flex;align-items:center;gap:10px}
+.contact-actions .button-light{gap:11px}
+@media(max-width:700px){.profile-photo-wrap{height:240px}.profile-socials{flex-wrap:wrap}.profile-socials a{flex:1;justify-content:center}.profile-panel{max-width:100%}}
