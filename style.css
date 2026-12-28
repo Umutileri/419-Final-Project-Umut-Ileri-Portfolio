@@ -708,7 +708,7 @@
 
 
 /* Theme-aware contact surface */
-.contact-editorial{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.contact-editorial{background:transparent;color:var(--ink);border:0}
 .contact-editorial .section-label{color:var(--subtle)}
 .contact-editorial .contact-copy{color:var(--muted)}
 .contact-editorial .contact-link{border-color:var(--line);color:var(--ink)}
