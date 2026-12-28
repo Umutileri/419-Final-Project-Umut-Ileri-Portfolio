@@ -125,3 +125,58 @@
   .contact-link-icon{width:36px;height:36px}
   .contact-editorial-foot{flex-wrap:wrap;font-size:.49rem}
 }
+
+
+/* Hero direction 04 — quiet orbital accent */
+.hero{position:relative;overflow:hidden}
+.hero-grid{display:block;position:relative;min-height:560px}
+.hero-copy{position:relative;z-index:2;max-width:790px;padding:68px 0 45px}
+.hero h1{max-width:790px}
+.hero-description{max-width:510px}
+.hero-orbit{
+  position:absolute;z-index:1;
+  width:min(48vw,590px);aspect-ratio:1;
+  right:-2.5%;top:50%;transform:translateY(-50%);
+  pointer-events:none;display:grid;place-items:center;
+}
+.orbit-halo{
+  position:absolute;inset:12%;
+  border-radius:50%;
+  background:radial-gradient(circle, color-mix(in srgb,var(--accent) 13%,transparent) 0%, color-mix(in srgb,var(--accent) 5%,transparent) 42%, transparent 72%);
+  filter:blur(9px);
+}
+.orbit-ring{
+  position:absolute;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);
+  border-radius:50%;
+}
+.orbit-ring-one{inset:10%;transform:rotate(-28deg) scaleY(.48)}
+.orbit-ring-two{inset:19%;transform:rotate(52deg) scaleY(.58);border-color:color-mix(in srgb,var(--accent) 22%,transparent)}
+.orbit-core{
+  width:17%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--accent) 70%,white),var(--accent) 58%,color-mix(in srgb,var(--accent) 50%,transparent));
+  box-shadow:0 0 45px color-mix(in srgb,var(--accent) 28%,transparent),0 0 110px color-mix(in srgb,var(--accent) 15%,transparent);
+  opacity:.78;
+}
+.orbit-label{
+  position:absolute;color:var(--subtle);
+  font:500 .52rem var(--mono);letter-spacing:.13em;
+  white-space:nowrap;
+}
+.orbit-label-top{top:17%;right:4%}
+.orbit-label-bottom{bottom:17%;left:2%}
+:root[data-theme="dark"] .orbit-ring{border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+@media(max-width:900px){
+  .hero-grid{min-height:520px}
+  .hero-orbit{width:52vw;right:-10%;opacity:.72}
+  .hero-copy{max-width:680px}
+}
+@media(max-width:700px){
+  .hero-grid{min-height:0}
+  .hero-copy{padding:48px 0 28px}
+  .hero-orbit{width:75vw;right:-34%;top:42%;opacity:.38}
+  .hero h1{max-width:100%}
+  .hero-description{max-width:92%}
+  .orbit-label{font-size:.43rem}
+  .orbit-label-top{right:7%}
+  .orbit-label-bottom{left:0}
+}
