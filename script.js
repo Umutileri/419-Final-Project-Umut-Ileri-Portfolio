@@ -65,24 +65,43 @@ window.addEventListener("scroll", () => {
   }
 }, { passive: true });
 
-// Keep the left-side section markers in sync with the section in view.
+// Keep the section markers synchronized with the section nearest the reading line.
 const railLinks = [...document.querySelectorAll(".section-rail-link")];
 const railLabel = document.querySelector("#section-rail-label");
-const sectionNames = {
-  home: "HOME", about: "ABOUT", experience: "EXPERIENCE",
-  work: "SELECTED WORK", toolkit: "TOOLKIT", learning: "LEARNING", contact: "CONTACT"
-};
-const sectionObserver = new IntersectionObserver((entries) => {
-  const visible = entries.filter(entry => entry.isIntersecting)
-    .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-  if (!visible) return;
-  const activeId = visible.target.id;
-  railLinks.forEach(link => {
-    const active = link.dataset.section === activeId;
-    link.classList.toggle("is-active", active);
-    if (active) link.setAttribute("aria-current", "location");
-    else link.removeAttribute("aria-current");
-  });
-  if (railLabel) railLabel.textContent = sectionNames[activeId] || activeId.toUpperCase();
-}, { rootMargin: "-32% 0px -42% 0px", threshold: [0, .1, .25, .5, .75] });
-document.querySelectorAll("main section[id]").forEach(section => sectionObserver.observe(section));
+const observedSections = railLinks
+  .map(link => document.getElementById(link.dataset.section))
+  .filter(Boolean);
+
+let sectionSpyTicking = false;
+function updateActiveSection() {
+  const readingLine = window.scrollY + window.innerHeight * 0.42;
+  let activeSection = observedSections[0];
+
+  for (const section of observedSections) {
+    if (section.offsetTop <= readingLine) activeSection = section;
+    else break;
+  }
+
+  if (activeSection) {
+    const activeId = activeSection.id;
+    railLinks.forEach(link => {
+      const active = link.dataset.section === activeId;
+      link.classList.toggle("is-active", active);
+      if (active) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+    if (railLabel) railLabel.textContent = (sectionNames[activeId] || activeId).replace("SELECTED WORK", "WORK");
+  }
+  sectionSpyTicking = false;
+}
+
+function requestSectionSpyUpdate() {
+  if (!sectionSpyTicking) {
+    window.requestAnimationFrame(updateActiveSection);
+    sectionSpyTicking = true;
+  }
+}
+
+window.addEventListener("scroll", requestSectionSpyUpdate, { passive: true });
+window.addEventListener("resize", requestSectionSpyUpdate);
+updateActiveSection();
