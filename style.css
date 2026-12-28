@@ -605,3 +605,72 @@
 @media(prefers-reduced-motion:reduce){
   .section-rail-label,.section-rail-link span{transition:none}
 }
+
+
+/* Selected work — editorial project panels, no synthetic product screenshots */
+.projects-editorial{align-items:stretch;gap:22px}
+.projects-editorial .project-card{overflow:hidden}
+.projects-editorial .project-visual{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  padding:34px 42px;
+  min-height:250px;
+}
+.projects-editorial .project-featured .project-visual{min-height:330px}
+.projects-editorial .project-visual-index,
+.projects-editorial .project-visual-foot{
+  font:500 .55rem var(--mono);
+  letter-spacing:.12em;
+  opacity:.72;
+}
+.projects-editorial .project-visual-index{position:absolute;top:22px;left:25px}
+.projects-editorial .project-visual-foot{position:absolute;bottom:20px;left:25px}
+.projects-editorial .project-visual p{
+  margin:12px 0 0;
+  font:500 .62rem/1.7 var(--mono);
+  letter-spacing:.13em;
+}
+.puer-visual{background:#e8edf0;color:#203744}
+.puer-wordmark{
+  font:800 clamp(4.5rem,9vw,7.5rem)/.8 var(--display);
+  letter-spacing:-.11em;
+}
+.puer-wordmark span{color:#8da8b5}
+.puer-visual .visual-rule{width:100%;max-width:300px;height:1px;background:#20374435;margin-top:28px}
+.visibilio-visual{background:#e9e5ee;color:#30233e}
+.visibilio-wordmark{
+  font:750 clamp(2.6rem,5vw,4rem)/1 var(--display);
+  letter-spacing:-.09em;
+}
+.visibilio-wordmark span{color:#9c78bd}
+.project-status{
+  margin-top:24px;
+  padding:7px 10px;
+  border:1px solid #30233e35;
+  font:500 .53rem var(--mono);
+  letter-spacing:.1em;
+}
+.scrimba-visual{background:#f0ece6;color:#29251f}
+.scrimba-mark{
+  font:700 clamp(3.8rem,7vw,5.5rem)/.9 var(--mono);
+  letter-spacing:-.12em;
+  color:#5b4b70;
+}
+.projects-editorial .project-info{padding:27px 29px 29px}
+.projects-editorial .project-info h3{margin-top:15px}
+.projects-editorial .project-secondary{display:grid;grid-template-rows:210px 1fr}
+.projects-editorial .project-secondary .project-visual{min-height:210px;padding:30px}
+.projects-editorial .project-secondary .project-visual-index{top:17px;left:20px}
+.projects-editorial .project-secondary .project-visual-foot{bottom:16px;left:20px}
+@media(max-width:900px){
+  .projects-editorial .project-featured{grid-template-columns:1fr}
+  .projects-editorial .project-featured .project-visual{min-height:260px}
+}
+@media(max-width:700px){
+  .projects-editorial{grid-template-columns:1fr}
+  .projects-editorial .project-secondary{grid-template-rows:190px 1fr}
+  .projects-editorial .project-info{padding:22px}
+}
