@@ -65,43 +65,76 @@ window.addEventListener("scroll", () => {
   }
 }, { passive: true });
 
-// Keep the section markers synchronized with the section nearest the reading line.
+// Track the section crossing a fixed reading line in the viewport.
 const railLinks = [...document.querySelectorAll(".section-rail-link")];
 const railLabel = document.querySelector("#section-rail-label");
-const observedSections = railLinks
+const sectionLabels = {
+  home: "HOME",
+  about: "ABOUT",
+  experience: "EXPERIENCE",
+  work: "SELECTED WORK",
+  toolkit: "TOOLKIT",
+  learning: "LEARNING",
+  contact: "CONTACT"
+};
+const trackedSections = railLinks
   .map(link => document.getElementById(link.dataset.section))
   .filter(Boolean);
 
 let sectionSpyTicking = false;
+
 function updateActiveSection() {
-  const readingLine = window.scrollY + window.innerHeight * 0.42;
-  let activeSection = observedSections[0];
-
-  for (const section of observedSections) {
-    if (section.offsetTop <= readingLine) activeSection = section;
-    else break;
+  if (!trackedSections.length) {
+    sectionSpyTicking = false;
+    return;
   }
 
-  if (activeSection) {
-    const activeId = activeSection.id;
-    railLinks.forEach(link => {
-      const active = link.dataset.section === activeId;
-      link.classList.toggle("is-active", active);
-      if (active) link.setAttribute("aria-current", "location");
-      else link.removeAttribute("aria-current");
-    });
-    if (railLabel) railLabel.textContent = (sectionNames[activeId] || activeId).replace("SELECTED WORK", "WORK");
+  const readingLine = window.innerHeight * 0.42;
+  let activeSection = trackedSections[0];
+
+  for (const section of trackedSections) {
+    if (section.getBoundingClientRect().top <= readingLine) {
+      activeSection = section;
+    } else {
+      break;
+    }
   }
+
+  // Make the final section active when the page reaches its bottom.
+  const atPageBottom = window.scrollY + window.innerHeight >=
+    document.documentElement.scrollHeight - 2;
+  if (atPageBottom) activeSection = trackedSections[trackedSections.length - 1];
+
+  const activeId = activeSection.id;
+  railLinks.forEach(link => {
+    const active = link.dataset.section === activeId;
+    link.classList.toggle("is-active", active);
+    if (active) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  });
+
+  if (railLabel) railLabel.textContent = sectionLabels[activeId] || activeId.toUpperCase();
   sectionSpyTicking = false;
 }
 
 function requestSectionSpyUpdate() {
-  if (!sectionSpyTicking) {
-    window.requestAnimationFrame(updateActiveSection);
-    sectionSpyTicking = true;
-  }
+  if (sectionSpyTicking) return;
+  sectionSpyTicking = true;
+  window.requestAnimationFrame(updateActiveSection);
 }
 
 window.addEventListener("scroll", requestSectionSpyUpdate, { passive: true });
 window.addEventListener("resize", requestSectionSpyUpdate);
-updateActiveSection();
+window.addEventListener("load", requestSectionSpyUpdate);
+railLinks.forEach(link => link.addEventListener("click", () => {
+  const target = document.getElementById(link.dataset.section);
+  if (!target) return;
+  railLinks.forEach(item => {
+    const active = item === link;
+    item.classList.toggle("is-active", active);
+    if (active) item.setAttribute("aria-current", "location");
+    else item.removeAttribute("aria-current");
+  });
+  if (railLabel) railLabel.textContent = sectionLabels[link.dataset.section] || link.dataset.section.toUpperCase();
+}));
+requestSectionSpyUpdate();
