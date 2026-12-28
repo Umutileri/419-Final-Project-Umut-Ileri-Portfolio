@@ -369,3 +369,26 @@
   .learning-bottom{align-items:flex-start}
   .learning-repo-button{width:100%}
 }
+
+
+/* Contact polish — direct language and dependable social marks */
+.contact-intro h2{
+  max-width:600px;
+  font-size:clamp(3.2rem,6vw,5.4rem);
+  line-height:.98;
+}
+.contact-intro h2 em{color:var(--accent)}
+.contact-link-icon .brand-icon{
+  width:17px;height:17px;
+  fill:none;stroke:currentColor;stroke-width:1.7;
+  stroke-linecap:round;stroke-linejoin:round;
+}
+.contact-link-icon .brand-icon rect,
+.contact-link-icon .brand-icon circle{fill:none}
+.contact-link:hover .contact-link-icon{
+  border-color:color-mix(in srgb,var(--accent) 55%,var(--line));
+  background:var(--accent-soft);
+}
+@media(max-width:700px){
+  .contact-intro h2{font-size:clamp(3rem,12vw,4.4rem)}
+}
