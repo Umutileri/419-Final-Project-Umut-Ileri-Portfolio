@@ -723,3 +723,20 @@
 .contact-editorial .contact-link-copy strong{color:var(--ink)}
 .contact-editorial .contact-link-copy small{color:var(--muted)}
 .contact-editorial .contact-editorial-foot{border-color:var(--line);color:var(--subtle)}
+
+/* Motion-powered, restrained pointer response for the hero orbit */
+.hero-orbit{
+  transform:translate3d(var(--motion-x,0px),calc(-50% + var(--motion-y,0px)),0)
+    rotate(var(--motion-rotate,0deg));
+  transform-origin:55% 50%;
+  will-change:transform;
+}
+@media(max-width:900px){
+  .hero-orbit{transform:translate3d(0,-50%,0)}
+}
+@media(max-width:700px){
+  .hero-orbit{transform:translate3d(0,0,0)}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-orbit{transform:translateY(-50%);will-change:auto}
+}
