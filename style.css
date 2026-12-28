@@ -488,3 +488,35 @@
 .hero-sculpture{display:none}
 @media(max-width:900px){.hero-orbit{width:48vw;right:-9%;opacity:.65}}
 @media(max-width:700px){.hero-orbit{width:76vw;right:-35%;top:43%;opacity:.4}}
+
+
+/* Refined navbar CTA */
+.nav-shell{height:72px}
+.desktop-nav{gap:clamp(20px,2.5vw,34px)}
+.desktop-nav a{
+  position:relative;
+  padding:8px 0;
+  font-size:.76rem;
+  letter-spacing:.005em;
+}
+.desktop-nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;
+  background:var(--accent);transition:right .22s ease;
+}
+.desktop-nav a:hover::after{right:0}
+.nav-actions{gap:16px}
+.nav-cta{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:40px;padding:0 17px;
+  border:1px solid color-mix(in srgb,var(--accent) 55%,var(--line));
+  border-radius:3px;background:transparent;color:var(--ink);
+  font-size:.72rem;font-weight:650;letter-spacing:.01em;
+  transition:background .2s,border-color .2s,color .2s,transform .2s;
+}
+.nav-cta:hover{
+  background:var(--accent);border-color:var(--accent);color:#fff;
+  transform:translateY(-1px);
+}
+@media(max-width:900px){
+  .nav-shell{height:66px}
+}
