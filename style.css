@@ -279,3 +279,63 @@
   .hero-orbit{width:76vw;right:-36%;top:43%;opacity:.4}
   .hero-bottomline{margin-top:24px}
 }
+
+
+/* Learning section — refined course feature card */
+.learning-section .section-heading{margin-bottom:34px}
+.learning-card{
+  grid-template-columns:76px minmax(0,1fr);
+  align-items:start;
+  gap:28px;
+  padding:32px 36px;
+  background:linear-gradient(115deg,var(--surface) 0%,color-mix(in srgb,var(--surface) 88%,var(--accent-soft)) 100%);
+  border:1px solid var(--line);
+  border-radius:3px;
+}
+.learning-symbol{
+  width:64px;height:64px;
+  border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line));
+  border-radius:3px;
+  background:var(--accent-soft);
+  display:grid;place-items:center;
+  color:var(--accent);
+}
+.learning-symbol svg{width:27px;height:27px;stroke-width:1.5}
+.learning-content{min-width:0}
+.learning-content .project-overline{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:16px;flex-wrap:wrap;
+}
+.learning-status{
+  color:var(--accent);
+  font:500 .55rem var(--mono);
+  letter-spacing:.08em;
+}
+.learning-status i{
+  display:inline-block;width:6px;height:6px;border-radius:50%;
+  background:currentColor;box-shadow:0 0 10px color-mix(in srgb,var(--accent) 45%,transparent);
+}
+.learning-content h3{
+  margin:18px 0 10px;
+  font:750 clamp(1.35rem,2.5vw,1.8rem)/1.15 var(--display);
+  letter-spacing:-.055em;
+}
+.learning-content>p{max-width:690px;line-height:1.8}
+.learning-bottom{
+  align-items:center;margin-top:25px;padding-top:19px;
+  border-top:1px solid var(--line);
+}
+.learning-examples{gap:8px}
+.learning-examples span{
+  padding:7px 10px;border:1px solid var(--line);border-radius:2px;
+  background:color-mix(in srgb,var(--surface) 80%,transparent);
+  color:var(--muted);font:500 .58rem var(--mono);
+}
+.learning-bottom>a{white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.learning-bottom>a:hover{color:var(--ink)}
+@media(max-width:700px){
+  .learning-card{grid-template-columns:1fr;gap:20px;padding:22px}
+  .learning-symbol{width:52px;height:52px}
+  .learning-content .project-overline{align-items:flex-start}
+  .learning-bottom{align-items:flex-start;flex-direction:column}
+}
