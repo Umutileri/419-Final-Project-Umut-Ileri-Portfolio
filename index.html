@@ -23,6 +23,7 @@
       };
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
@@ -43,7 +44,7 @@
             <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
             <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.6 8.6 0 1 0 20.5 14.2Z"/></svg>
           </button>
-          <a class="nav-cta" href="mailto:ileri.umut2@gmail.com">Let's talk <span>↗</span></a>
+          <a class="nav-cta" href="mailto:ileri.umut2@gmail.com">Let's talk <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
           <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
             <span></span><span></span>
           </button>
@@ -63,8 +64,8 @@
             <h1>I build thoughtful<br /><span>digital experiences.</span></h1>
             <p class="hero-description">Frontend-focused developer with hands-on UI experience at Jotform. I enjoy turning ideas into clear, responsive and useful interfaces.</p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#work">Explore my work <span>↗</span></a>
-              <a class="text-link" href="#about">A little about me <span>↓</span></a>
+              <a class="button button-primary" href="#work">Explore my work <i data-lucide="move-up-right" aria-hidden="true"></i></a>
+              <a class="text-link" href="#about">A little about me <i data-lucide="arrow-down" aria-hidden="true"></i></a>
             </div>
             <div class="hero-meta">
               <span>Ankara, Türkiye</span><span class="meta-separator"></span><span>Open to frontend opportunities</span>
@@ -91,7 +92,7 @@
         <div class="section-heading"><span class="section-index">01</span><div><p class="section-label">A LITTLE CONTEXT</p><h2>About <em>me.</em></h2></div></div>
         <div class="about-grid">
           <div class="about-lead"><p>I'm a fourth-year <strong>Computer Education and Instructional Technology</strong> student at Middle East Technical University, focused on frontend development and building user-friendly digital products.</p></div>
-          <div class="about-details"><p>My experience ranges from developing responsive interfaces in a product team at Jotform to building independent and academic projects. I care about the details that make interfaces feel considered: structure, spacing, accessibility and responsive behavior.</p><p>After an Erasmus+ exchange at the University of Salerno, I'm continuing to grow my frontend skills while exploring backend fundamentals and full-stack development.</p><div class="about-facts"><div><strong>3.52 / 4.00</strong><span>GPA · METU</span></div><div><strong>2021—2027</strong><span>Undergraduate studies</span></div><div><strong>B2</strong><span>English</span></div></div></div>
+          <div class="about-details"><p>My experience ranges from developing responsive interfaces in a product team at Jotform to building independent and academic projects. I care about the details that make interfaces feel considered: structure, spacing, accessibility and responsive behavior.</p><p>After an Erasmus+ exchange at the University of Salerno, I'm continuing to grow my frontend skills while exploring backend fundamentals and full-stack development.</p><div class="about-facts"><div><strong>3.52 / 4.00</strong><span>GPA · METU</span></div><div><strong>2021—2027</strong><span>Undergraduate studies</span></div></div></div>
         </div>
       </section>
 
@@ -100,7 +101,7 @@
         <div class="experience-list">
           <article class="experience-item">
             <div class="experience-date">JUN — AUG 2026</div>
-            <div class="experience-main"><div class="experience-title-row"><h3>UI Developer Intern</h3><span class="experience-type">INTERNSHIP</span></div><p class="experience-company">Jotform <span>·</span> Product & UI development</p><ul><li>Developed responsive user interfaces using HTML, CSS, SCSS and JavaScript.</li><li>Collaborated with the development team using Git/GitHub in an Agile environment.</li><li>Built UI components while following existing project structures and coding practices.</li></ul><div class="tag-row"><span>HTML</span><span>CSS / SCSS</span><span>JavaScript</span><span>Git</span></div></div>
+            <div class="experience-main jotform-experience"><div class="jotform-brandline"><span class="jotform-wordmark">Jotform<span>.</span></span><span class="experience-type">INTERNSHIP · 30 WORKING DAYS</span></div><div class="experience-title-row"><h3>UI Developer Intern</h3><span class="experience-company">Product & UI Development</span></div><p class="experience-note">Worked on real product interfaces in a collaborative development team, contributing to responsive UI implementation and component-level improvements.</p><ul><li>Built and refined responsive interface sections using HTML, CSS, Tailwind CSS and JavaScript.</li><li>Worked with existing code structures and UI patterns while developing product pages and components.</li><li>Used Git and GitHub to contribute within the team's development workflow.</li></ul><div class="tag-row"><span>HTML</span><span>CSS</span><span>Tailwind CSS</span><span>JavaScript</span><span>Git / GitHub</span></div></div>
           </article>
           <article class="experience-item">
             <div class="experience-date">JUL — SEP 2024</div>
@@ -108,8 +109,8 @@
           </article>
         </div>
         <div class="education-strip">
-          <div class="education-card"><img src="images/odtü-logo.png" alt="Middle East Technical University logo" /><div><p class="section-label">2021 — 2027</p><h3>Middle East Technical University</h3><p>Computer Education and Instructional Technology · GPA 3.52 / 4.00</p></div><span class="education-location">ANKARA, TR</span></div>
-          <div class="education-card"><img src="images/logo-unisa-png.png" alt="University of Salerno logo" /><div><p class="section-label">FEB — JUL 2025</p><h3>Università degli Studi di Salerno</h3><p>Erasmus+ Exchange Programme · Salerno, Italy</p></div><span class="education-location">ITALY</span></div>
+          <div class="education-card"><div class="university-mark metu-mark" aria-hidden="true">METU</div><div class="education-copy"><p class="section-label">2021 — 2027</p><h3>Middle East Technical University</h3><p>Computer Education and Instructional Technology</p><strong class="education-detail">GPA 3.52 / 4.00</strong></div><span class="education-location">ANKARA, TR</span></div>
+          <div class="education-card"><div class="university-mark unisa-mark" aria-hidden="true">UNISA</div><div class="education-copy"><p class="section-label">FEB — JUL 2025</p><h3>Università degli Studi di Salerno</h3><p>Erasmus+ Exchange Programme</p><strong class="education-detail">Salerno, Italy</strong></div><span class="education-location">ITALY</span></div>
         </div>
       </section>
 
@@ -118,11 +119,11 @@
         <div class="projects-grid">
           <article class="project-card project-featured">
             <div class="project-visual visual-visibilio"><div class="visual-browser"><div class="browser-bar"><i></i><i></i><i></i><span>visibilio.app</span></div><div class="visibilio-preview"><div class="preview-sidebar"><b>V.</b><span></span><span></span><span></span><span></span></div><div class="preview-content"><small>WEBSITE OVERVIEW</small><strong>Make every<br/>pixel count.</strong><div class="preview-cards"><i></i><i></i><i></i></div></div></div></div><span class="visual-caption">01 / PRODUCT CONCEPT</span></div>
-            <div class="project-info"><div class="project-overline"><span>INDEPENDENT PROJECT</span><span>2026</span></div><h3>Visibilio</h3><p>A web UI improvement concept exploring how website owners can identify interface issues and get actionable suggestions through an AI-assisted workflow.</p><div class="tag-row"><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vite</span></div><div class="project-links"><a href="https://github.com/Umutileri/Visibilio" target="_blank" rel="noreferrer">GitHub repository ↗</a><span>Product in development</span></div></div>
+            <div class="project-info"><div class="project-overline"><span>INDEPENDENT PROJECT</span><span>2026</span></div><h3>Visibilio</h3><p>A web UI improvement concept exploring how website owners can identify interface issues and get actionable suggestions through an AI-assisted workflow.</p><div class="tag-row"><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vite</span></div><div class="project-links"><a href="https://github.com/Umutileri/Visibilio" target="_blank" rel="noreferrer">GitHub repository <i data-lucide="arrow-up-right" aria-hidden="true"></i></a><span>Product in development</span></div></div>
           </article>
           <article class="project-card">
             <div class="project-visual visual-puer"><div class="puer-mark">P<span>.</span></div><div class="puer-lines"><i></i><i></i><i></i><i></i></div><span class="visual-caption">02 / ACADEMIC TEAM PROJECT</span></div>
-            <div class="project-info"><div class="project-overline"><span>METU · ACADEMIC PROJECT</span><span>2025—26</span></div><h3>Puer Management</h3><p>A project management and peer-evaluation platform for university group projects. Contributed to frontend implementation and responsive UI.</p><div class="tag-row"><span>React</span><span>JavaScript</span><span>HTML / CSS</span><span>GitHub</span></div><div class="project-links"><a href="https://github.com/Umutileri/Puer_Management_CEIT435_436" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://puermanagement-app.onrender.com/" target="_blank" rel="noreferrer">Live demo ↗</a></div></div>
+            <div class="project-info"><div class="project-overline"><span>METU · ACADEMIC PROJECT</span><span>2025—26</span></div><h3>Puer Management</h3><p>A project management and peer-evaluation platform for university group projects. Contributed to frontend implementation and responsive UI.</p><div class="tag-row"><span>React</span><span>JavaScript</span><span>HTML / CSS</span><span>GitHub</span></div><div class="project-links"><a href="https://github.com/Umutileri/Puer_Management_CEIT435_436" target="_blank" rel="noreferrer">GitHub <i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://puermanagement-app.onrender.com/" target="_blank" rel="noreferrer">Live demo <i data-lucide="external-link" aria-hidden="true"></i></a></div></div>
           </article>
           <article class="project-card">
             <div class="project-visual visual-dice"><div class="dice-board"><span>⚄</span><b>VS</b><span>⚂</span></div><span class="visual-caption">03 / JAVASCRIPT GAME</span></div>
@@ -150,7 +151,7 @@
       </section>
 
       <section class="section-wrap contact-section" id="contact">
-        <div class="contact-panel"><div><p class="section-label">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's make<br/><em>something useful.</em></h2><p class="contact-copy">I'm always happy to connect, exchange ideas and explore opportunities in frontend development.</p></div><div class="contact-actions"><a class="button button-light" href="mailto:ileri.umut2@gmail.com">Email me <span>↗</span></a><a href="https://www.linkedin.com/in/umutileri/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/Umutileri" target="_blank" rel="noreferrer">GitHub ↗</a></div><div class="contact-foot"><span>UMUT İLERİ · ANKARA, TÜRKİYE</span><span>LET'S BUILD WITH INTENTION.</span></div></div>
+        <div class="contact-panel"><div><p class="section-label">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's make<br/><em>something useful.</em></h2><p class="contact-copy">I'm always happy to connect, exchange ideas and explore opportunities in frontend development.</p></div><div class="contact-actions"><a class="button button-light" href="mailto:ileri.umut2@gmail.com">Email me <i data-lucide="mail" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/umutileri/" target="_blank" rel="noreferrer">LinkedIn <i data-lucide="arrow-up-right" aria-hidden="true"></i></a><a href="https://github.com/Umutileri" target="_blank" rel="noreferrer">GitHub ↗</a></div><div class="contact-foot"><span>UMUT İLERİ · ANKARA, TÜRKİYE</span><span>LET'S BUILD WITH INTENTION.</span></div></div>
       </section>
     </main>
     <footer class="site-footer"><span>© <span id="year"></span> Umut İleri</span><span>Designed & built with care.</span><a href="#home">Back to top ↑</a></footer>
