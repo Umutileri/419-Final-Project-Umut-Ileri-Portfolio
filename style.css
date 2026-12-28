@@ -4,3 +4,35 @@
 @media(max-width:900px){.hero-grid{gap:5%;grid-template-columns:1.1fr .8fr}.hero h1{font-size:clamp(3.2rem,7vw,5rem)}.profile-photo-wrap{height:190px}.education-card{align-items:flex-start;flex-wrap:wrap}.education-location{margin-left:58px}.section-block{padding-top:88px}}
 @media(max-width:700px){.nav-shell{height:66px;padding:0 20px}.desktop-nav,.nav-cta{display:none}.menu-toggle{display:flex;width:38px;height:38px;border:1px solid var(--line);background:var(--surface);border-radius:50%;align-items:center;justify-content:center;flex-direction:column;gap:5px}.menu-toggle span{width:14px;height:1.5px;background:var(--ink)}.mobile-nav{display:none;position:absolute;top:66px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 22px 20px}.mobile-nav.is-open{display:grid;gap:0}.mobile-nav a{padding:13px 0;border-bottom:1px solid var(--line)}.section-wrap{padding-left:21px;padding-right:21px}.hero{padding-top:55px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:40px}.hero h1{font-size:clamp(3.2rem,13vw,5rem)}.hero-kicker{margin-top:27px}.hero-description{font-size:.9rem}.hero-meta{margin-top:35px;flex-wrap:wrap}.profile-panel{max-width:440px}.profile-photo-wrap{height:250px}.hero-bottomline{margin-top:45px}.section-heading{grid-template-columns:30px 1fr;gap:12px;margin-bottom:32px}.heading-aside{grid-column:2;margin:0}.section-heading h2{font-size:2.8rem}.about-grid{grid-template-columns:1fr;gap:25px}.about-lead p{font-size:1.7rem}.experience-item{grid-template-columns:1fr;gap:13px;padding:25px 0}.experience-date{font-size:.57rem}.education-strip,.projects-grid,.toolkit-grid{grid-template-columns:1fr}.project-featured{grid-column:auto;grid-template-columns:1fr}.project-visual{min-height:220px}.project-info{padding:22px}.education-card{padding:17px}.learning-card{grid-template-columns:1fr;padding:21px;gap:16px}.learning-symbol{width:70px;height:70px;font-size:2.5rem}.learning-bottom{align-items:flex-start;flex-direction:column}.contact-section{padding-top:85px;padding-bottom:45px}.contact-panel{grid-template-columns:1fr;padding:35px 25px 20px;gap:28px}.contact-panel h2{font-size:3.3rem}.contact-actions{flex-direction:row;flex-wrap:wrap;align-items:center}.contact-foot{gap:15px;flex-wrap:wrap}.site-footer{padding:0 21px 22px;gap:12px;flex-wrap:wrap}.about-facts{gap:8px}.about-facts strong{font-size:1rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Portfolio refinement: quieter iconography, stronger experience and education hierarchy */
+.nav-cta,.button,.text-link,.project-links a,.learning-bottom>a,.contact-actions>a:not(.button),.site-footer a{display:inline-flex;align-items:center;gap:9px}
+.nav-cta i,.button i,.text-link i,.project-links i,.learning-bottom>a i,.contact-actions i{width:15px;height:15px;stroke-width:1.7}
+.button-primary{gap:14px}
+.text-link{gap:8px;transition:color .2s}
+.text-link:hover{color:var(--accent)}
+.jotform-experience{position:relative;padding:25px 28px 25px 30px;background:var(--surface);border:1px solid color-mix(in srgb,var(--accent) 24%,var(--line));border-left:3px solid var(--accent);box-shadow:var(--shadow)}
+.jotform-brandline{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.jotform-wordmark{font:800 1.5rem var(--display);letter-spacing:-.075em;color:var(--ink)}
+.jotform-wordmark span{color:#ff6b35}
+.jotform-experience .experience-title-row{align-items:baseline}
+.jotform-experience .experience-title-row h3{font-size:1.55rem}
+.jotform-experience .experience-company{margin:0;color:var(--accent);font-size:.7rem;font-weight:600}
+.jotform-experience .experience-note{max-width:720px;margin:13px 0}
+.jotform-experience ul{margin-top:12px}
+.jotform-experience .tag-row{margin-top:17px}
+.education-strip{gap:18px}
+.education-card{position:relative;min-height:154px;padding:24px;gap:20px;align-items:center;transition:border-color .2s,transform .2s}
+.education-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.university-mark{width:64px;height:64px;flex:none;display:grid;place-items:center;border-radius:50%;font:800 .78rem var(--display);letter-spacing:-.04em}
+.metu-mark{background:#8d1b32;color:#fff;border:5px double #f4dfe4;box-shadow:0 0 0 1px #8d1b32}
+.unisa-mark{background:#f3f0e5;color:#245b75;border:1px solid #d8d1bd;letter-spacing:.03em}
+.education-copy{min-width:0}
+.education-card h3{font-size:1.05rem;line-height:1.3}
+.education-card p:last-of-type{font-size:.72rem;line-height:1.55}
+.education-detail{display:block;margin-top:8px;color:var(--accent);font:600 .65rem var(--mono);letter-spacing:.025em}
+.education-location{align-self:flex-start;margin-left:auto;padding-top:5px}
+.about-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.education-card{padding:18px;gap:14px}.education-location{margin-left:auto}.jotform-experience{padding:22px}}
+@media(max-width:700px){.education-card{min-height:130px;align-items:center}.university-mark{width:54px;height:54px}.education-location{display:none}.jotform-experience{padding:20px 17px}.jotform-brandline{align-items:flex-start;flex-direction:column;gap:9px}.jotform-experience .experience-title-row{align-items:flex-start;flex-direction:column;gap:5px}.about-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
