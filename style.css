@@ -53,3 +53,75 @@
 
 /* Editorial spacing after removing the hero role eyebrow */
 .hero-kicker{margin-top:0}
+
+
+/* Contact — editorial split layout */
+.contact-section{padding-top:112px;padding-bottom:72px}
+.contact-editorial{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);
+  column-gap:clamp(48px,9vw,132px);
+  row-gap:48px;
+  padding:48px 0 0;
+  border-top:1px solid var(--line);
+}
+.contact-intro .section-label{margin-bottom:22px;letter-spacing:.1em}
+.contact-intro .section-label span{margin-left:8px;color:var(--accent)}
+.contact-intro h2{
+  margin:0;
+  max-width:720px;
+  font:800 clamp(2.8rem,6.2vw,5.25rem)/.99 var(--display);
+  letter-spacing:-.078em;
+}
+.contact-intro h2 em{font-style:normal;color:var(--accent)}
+.contact-intro .contact-copy{
+  max-width:430px;
+  margin:24px 0 0;
+  color:var(--muted);
+  font-size:.88rem;
+  line-height:1.85;
+}
+.contact-links{align-self:center;display:flex;flex-direction:column}
+.contact-link{
+  display:grid;
+  grid-template-columns:42px minmax(0,1fr) 20px;
+  align-items:center;
+  gap:15px;
+  padding:20px 0;
+  border-bottom:1px solid var(--line);
+  transition:padding .2s ease,color .2s ease;
+}
+.contact-link:first-child{border-top:1px solid var(--line)}
+.contact-link:hover{padding-left:7px;color:var(--accent)}
+.contact-link-icon{
+  width:40px;height:40px;
+  display:grid;place-items:center;
+  border:1px solid var(--line);
+  border-radius:50%;
+  color:var(--accent);
+  background:var(--surface);
+}
+.contact-link-icon svg{width:17px;height:17px;stroke-width:1.7}
+.contact-link-copy{display:flex;flex-direction:column;gap:5px;min-width:0}
+.contact-link-copy strong{font-size:.84rem;font-weight:700;color:var(--ink)}
+.contact-link-copy small{font-size:.69rem;color:var(--muted);overflow-wrap:anywhere}
+.contact-link-arrow{width:16px;height:16px;color:var(--subtle);stroke-width:1.7;transition:transform .2s,color .2s}
+.contact-link:hover .contact-link-arrow{transform:translate(2px,-2px);color:var(--accent)}
+.contact-editorial-foot{
+  grid-column:1/-1;
+  display:flex;justify-content:space-between;gap:18px;
+  padding-top:17px;border-top:1px solid var(--line);
+  color:var(--subtle);font: .53rem var(--mono);letter-spacing:.07em;
+}
+@media(max-width:800px){
+  .contact-editorial{grid-template-columns:1fr;gap:32px;padding-top:38px}
+  .contact-links{max-width:100%}
+}
+@media(max-width:700px){
+  .contact-section{padding-top:85px;padding-bottom:48px}
+  .contact-intro h2{font-size:clamp(2.8rem,12vw,4rem)}
+  .contact-intro .contact-copy{font-size:.82rem}
+  .contact-link{padding:16px 0;grid-template-columns:38px minmax(0,1fr) 18px;gap:12px}
+  .contact-link-icon{width:36px;height:36px}
+  .contact-editorial-foot{flex-wrap:wrap;font-size:.49rem}
+}
