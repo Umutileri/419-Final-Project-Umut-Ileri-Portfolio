@@ -7,7 +7,7 @@ A personal portfolio showcasing my frontend development experience, selected pro
 
 ## About
 
-I'm a fourth-year Computer Education and Instructional Technology student at Middle East Technical University (METU), focused on frontend development and building user-friendly digital experiences. I completed a UI Developer internship at Jotform, where I worked on responsive interfaces with HTML, CSS, JavaScript and a custom CSS library and collaborated through Git/GitHub in an Agile team.
+I'm a fourth-year Computer Education and Instructional Technology student at Middle East Technical University (METU), focused on frontend development and building user-friendly digital experiences. I completed a UI Developer internship at Jotform, where I built reusable UI components, implemented responsive layouts and accessibility improvements, prepared a project-specific CSS library, and collaborated with a cross-functional team using Git/GitHub.
 
 ## Featured work
 
