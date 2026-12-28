@@ -25,13 +25,8 @@
 .education-strip{gap:18px}
 .education-card{position:relative;min-height:154px;padding:24px;gap:20px;align-items:center;transition:border-color .2s,transform .2s}
 .education-card:hover{border-color:var(--accent);transform:translateY(-2px)}
-.university-mark{width:64px;height:64px;flex:none;display:grid;place-items:center;border-radius:50%;font:800 .78rem var(--display);letter-spacing:-.04em}
-.metu-mark{background:#8d1b32;color:#fff;border:5px double #f4dfe4;box-shadow:0 0 0 1px #8d1b32}
-.unisa-mark{background:#f3f0e5;color:#245b75;border:1px solid #d8d1bd;letter-spacing:.03em}
-.education-copy{min-width:0}
 .education-card h3{font-size:1.05rem;line-height:1.3}
 .education-card p:last-of-type{font-size:.72rem;line-height:1.55}
-.education-detail{display:block;margin-top:8px;color:var(--accent);font:600 .65rem var(--mono);letter-spacing:.025em}
 .education-location{align-self:flex-start;margin-left:auto;padding-top:5px}
 .about-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:900px){.education-card{padding:18px;gap:14px}.education-location{margin-left:auto}.jotform-experience{padding:22px}}
