@@ -7,7 +7,7 @@ function setTheme(theme) {
   root.dataset.theme = theme;
   const isDark = theme === "dark";
   themeToggle?.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", isDark ? "#151519" : "#f7f7f5");
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", isDark ? "#0d0c10" : "#f7f6f8");
 }
 
 themeToggle?.addEventListener("click", () => {
@@ -16,7 +16,7 @@ themeToggle?.addEventListener("click", () => {
 
 const savedTheme = localStorage.getItem("umut-portfolio-theme");
 const preferredDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-setTheme(savedTheme || (preferredDark ? "dark" : "light"));
+setTheme(savedTheme || "dark");
 themeToggle?.addEventListener("click", () => {
   localStorage.setItem("umut-portfolio-theme", root.dataset.theme);
 });
