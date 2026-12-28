@@ -185,32 +185,40 @@
 /* Visual direction: near-black canvas, soft lavender and one orbital stroke */
 :root{
   color-scheme:dark;
-  --bg:#0d0c10;
-  --surface:#141319;
-  --surface-soft:#1c1922;
-  --ink:#f4f1f8;
-  --muted:#b9b4c2;
-  --subtle:#827c8b;
-  --line:#292530;
-  --accent:#c7a1f5;
-  --accent-soft:#251b31;
-  --header:rgba(13,12,16,.88);
-  --shadow:0 24px 70px rgba(0,0,0,.28);
+  --bg:#1a032e;
+  --surface:#240d38;
+  --surface-soft:#311747;
+  --ink:#fff7f4;
+  --muted:#d1bfcc;
+  --subtle:#a58fa5;
+  --line:#493253;
+  --accent:#ffb7a5;
+  --accent-soft:#3a1c42;
+  --header:rgba(26,3,46,.9);
+  --shadow:0 24px 70px rgba(8,0,18,.3);
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
-  --bg:#0d0c10;--surface:#141319;--surface-soft:#1c1922;
-  --ink:#f4f1f8;--muted:#b9b4c2;--subtle:#827c8b;
-  --line:#292530;--accent:#c7a1f5;--accent-soft:#251b31;
-  --header:rgba(13,12,16,.88);--shadow:0 24px 70px rgba(0,0,0,.28);
+  --bg:#1a032e;--surface:#240d38;--surface-soft:#311747;
+  --ink:#fff7f4;--muted:#d1bfcc;--subtle:#a58fa5;
+  --line:#493253;--accent:#ffb7a5;--accent-soft:#3a1c42;
+  --header:rgba(26,3,46,.9);--shadow:0 24px 70px rgba(8,0,18,.3);
 }
 :root[data-theme="light"]{
   color-scheme:light;
-  --bg:#f6f5f7;--surface:#fff;--surface-soft:#eeedf1;
-  --ink:#242229;--muted:#716d78;--subtle:#96919d;
-  --line:#e2dfe6;--accent:#795a9c;--accent-soft:#eee8f4;
-  --header:rgba(246,245,247,.9);--shadow:0 24px 70px rgba(31,26,38,.07);
+  --bg:#fff8f5;--surface:#ffffff;--surface-soft:#f8eae6;
+  --ink:#1a032e;--muted:#665566;--subtle:#8c7b8d;
+  --line:#ead9df;--accent:#1a032e;--accent-soft:#ffebe5;
+  --header:rgba(255,248,245,.92);--shadow:0 24px 70px rgba(45,15,43,.07);
 }
+:root[data-theme="light"] .button-primary,
+:root[data-theme="light"] .nav-cta{background:var(--accent);color:#fff8f5}
+:root[data-theme="dark"] .button-primary,
+:root[data-theme="dark"] .nav-cta{background:var(--accent);color:#1a032e}
+:root[data-theme="light"] .hero-kicker,
+:root[data-theme="light"] .hero h1 span,
+:root[data-theme="light"] .section-heading h2 em,
+:root[data-theme="light"] .contact-intro h2 em{color:var(--accent)}
 .hero-orbit{
   position:absolute;z-index:1;width:min(47vw,610px);height:auto;
   aspect-ratio:420/340;right:-1%;top:49%;transform:translateY(-50%);
