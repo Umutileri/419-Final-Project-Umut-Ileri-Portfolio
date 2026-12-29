@@ -782,3 +782,24 @@
 @media(max-width:900px){.hero-orbit.abstract-visual{width:42vw;right:-2%;opacity:.82}}
 @media(max-width:700px){.hero-orbit.abstract-visual{display:none}}
 @media(prefers-reduced-motion:reduce){.abstract-object{will-change:auto}}
+
+
+/* Restore the original line-based orbit and remove the sculptural object. */
+.hero-orbit.abstract-visual{display:block}
+.hero-orbit{
+  width:min(43vw,560px);height:auto;aspect-ratio:420/340;
+  right:-1.5%;top:51%;transform:translateY(-50%);
+  display:block;opacity:.88;perspective:none;overflow:visible;
+}
+.hero-orbit svg{
+  display:block;width:100%;height:100%;overflow:visible;
+  transform:translate3d(var(--orbit-x,0px),var(--orbit-y,0px),0) rotate(var(--orbit-rotate,0deg));
+  transform-origin:55% 50%;will-change:transform;
+}
+.orbit-arc{fill:none;stroke:color-mix(in srgb,var(--accent) 48%,transparent);stroke-width:1;vector-effect:non-scaling-stroke}
+.orbit-point-halo{fill:var(--accent);opacity:.38}
+.orbit-point{fill:#f7edff}
+.abstract-object{display:none!important}
+@media(max-width:900px){.hero-orbit{width:48vw;right:-9%;opacity:.65}}
+@media(max-width:700px){.hero-orbit{width:76vw;right:-35%;top:43%;opacity:.4}}
+@media(prefers-reduced-motion:reduce){.hero-orbit svg{will-change:auto}}
