@@ -1,42 +1,40 @@
 import { animate, motionValue } from "https://cdn.jsdelivr.net/npm/motion@12.23.24/+esm";
 
-const visual = document.querySelector(".hero-orbit");
 const hero = document.querySelector(".hero");
+const visual = document.querySelector(".hero-interface");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const finePointer = window.matchMedia("(pointer: fine)");
 
-if (visual && hero && finePointer.matches && !reduceMotion.matches) {
-  const x = motionValue(0);
-  const y = motionValue(0);
-  const rotation = motionValue(0);
-  let xAnimation;
-  let yAnimation;
-  let rotationAnimation;
+if (hero && visual && finePointer.matches && !reduceMotion.matches) {
+  const layers = [
+    { element: visual.querySelector(".interface-back"), x: motionValue(0), y: motionValue(0), factor: -0.35, xVar: "--back-x", yVar: "--back-y" },
+    { element: visual.querySelector(".interface-main"), x: motionValue(0), y: motionValue(0), factor: 1, xVar: "--main-x", yVar: "--main-y" },
+    { element: visual.querySelector(".interface-float"), x: motionValue(0), y: motionValue(0), factor: 1.65, xVar: "--float-x", yVar: "--float-y" }
+  ];
+  const activeAnimations = new Map();
 
-  x.on("change", value => visual.style.setProperty("--motion-x", `${value.toFixed(2)}px`));
-  y.on("change", value => visual.style.setProperty("--motion-y", `${value.toFixed(2)}px`));
-  rotation.on("change", value => visual.style.setProperty("--motion-rotate", `${value.toFixed(2)}deg`));
+  layers.forEach(layer => {
+    layer.x.on("change", value => layer.element.style.setProperty(layer.xVar, `${value.toFixed(2)}px`));
+    layer.y.on("change", value => layer.element.style.setProperty(layer.yVar, `${value.toFixed(2)}px`));
+  });
+
+  function moveTo(layer, targetX, targetY) {
+    activeAnimations.get(layer.element)?.forEach(animation => animation.stop());
+    const animations = [
+      animate(layer.x, targetX, { type: "spring", stiffness: 85, damping: 20, mass: 0.8 }),
+      animate(layer.y, targetY, { type: "spring", stiffness: 85, damping: 20, mass: 0.8 })
+    ];
+    activeAnimations.set(layer.element, animations);
+  }
 
   hero.addEventListener("pointermove", event => {
     const bounds = hero.getBoundingClientRect();
-    const relativeX = (event.clientX - bounds.left) / bounds.width - 0.5;
-    const relativeY = (event.clientY - bounds.top) / bounds.height - 0.5;
-
-    xAnimation?.stop();
-    yAnimation?.stop();
-    rotationAnimation?.stop();
-
-    xAnimation = animate(x, relativeX * 22, { type: "spring", stiffness: 90, damping: 22, mass: 0.8 });
-    yAnimation = animate(y, relativeY * 16, { type: "spring", stiffness: 90, damping: 22, mass: 0.8 });
-    rotationAnimation = animate(rotation, relativeX * 2.2, { type: "spring", stiffness: 80, damping: 24 });
+    const nx = (event.clientX - bounds.left) / bounds.width - 0.5;
+    const ny = (event.clientY - bounds.top) / bounds.height - 0.5;
+    layers.forEach(layer => moveTo(layer, nx * 24 * layer.factor, ny * 18 * layer.factor));
   });
 
   hero.addEventListener("pointerleave", () => {
-    xAnimation?.stop();
-    yAnimation?.stop();
-    rotationAnimation?.stop();
-    xAnimation = animate(x, 0, { type: "spring", stiffness: 75, damping: 20 });
-    yAnimation = animate(y, 0, { type: "spring", stiffness: 75, damping: 20 });
-    rotationAnimation = animate(rotation, 0, { type: "spring", stiffness: 75, damping: 20 });
+    layers.forEach(layer => moveTo(layer, 0, 0));
   });
 }
