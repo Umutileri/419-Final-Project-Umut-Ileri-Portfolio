@@ -803,3 +803,88 @@
 @media(max-width:900px){.hero-orbit{width:48vw;right:-9%;opacity:.65}}
 @media(max-width:700px){.hero-orbit{width:76vw;right:-35%;top:43%;opacity:.4}}
 @media(prefers-reduced-motion:reduce){.hero-orbit svg{will-change:auto}}
+
+
+/* Final typography and light-theme contrast pass */
+:root{
+  --display:"TASA Orbiter",sans-serif;
+  --body:"TASA Orbiter",sans-serif;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#fffaf8;
+  --surface:#ffffff;
+  --surface-soft:#f7eeeb;
+  --ink:#241b25;
+  --muted:#655b67;
+  --subtle:#827783;
+  --line:#e9dfe3;
+  --accent:#573b5f;
+  --accent-soft:#f5e9e7;
+  --header:rgba(255,250,248,.94);
+  --shadow:0 20px 55px rgba(45,27,43,.07);
+}
+:root[data-theme="light"] body,
+:root[data-theme="light"] .site-header,
+:root[data-theme="light"] .mobile-nav,
+:root[data-theme="light"] .section-wrap,
+:root[data-theme="light"] .section-block{
+  color:var(--ink);
+}
+:root[data-theme="light"] .wordmark,
+:root[data-theme="light"] .hero h1,
+:root[data-theme="light"] .section-heading h2,
+:root[data-theme="light"] .about-lead p,
+:root[data-theme="light"] .experience-title-row h3,
+:root[data-theme="light"] .education-card h3,
+:root[data-theme="light"] .project-info h3,
+:root[data-theme="light"] .learning-content h3,
+:root[data-theme="light"] .contact-panel h2{
+  color:var(--ink);
+}
+:root[data-theme="light"] .hero h1 span,
+:root[data-theme="light"] .section-heading h2 em,
+:root[data-theme="light"] .about-lead strong,
+:root[data-theme="light"] .contact-panel h2 em{
+  color:var(--accent);
+}
+:root[data-theme="light"] .hero-description,
+:root[data-theme="light"] .about-details p,
+:root[data-theme="light"] .experience-main ul,
+:root[data-theme="light"] .experience-note,
+:root[data-theme="light"] .project-info p,
+:root[data-theme="light"] .learning-content>p,
+:root[data-theme="light"] .heading-aside{
+  color:var(--muted);
+}
+:root[data-theme="light"] .profile-panel,
+:root[data-theme="light"] .education-card,
+:root[data-theme="light"] .project-card,
+:root[data-theme="light"] .learning-card,
+:root[data-theme="light"] .jotform-experience{
+  background:var(--surface);
+  color:var(--ink);
+  border-color:var(--line);
+}
+:root[data-theme="light"] .profile-panel:before{border-color:var(--line)}
+:root[data-theme="light"] .button-primary,
+:root[data-theme="light"] .nav-cta{
+  background:var(--accent);
+  color:#fff;
+}
+:root[data-theme="light"] .theme-toggle,
+:root[data-theme="light"] .menu-toggle{
+  background:var(--surface);
+  color:var(--ink);
+  border-color:var(--line);
+}
+:root[data-theme="light"] .contact-editorial,
+:root[data-theme="light"] .contact-panel{
+  background:transparent;
+  color:var(--ink);
+}
+:root[data-theme="light"] .contact-editorial .contact-copy{color:var(--muted)}
+:root[data-theme="light"] .contact-editorial .contact-link{color:var(--ink);border-color:var(--line)}
+:root[data-theme="light"] .contact-editorial .contact-link-copy strong{color:var(--ink)}
+:root[data-theme="light"] .contact-editorial .contact-link-copy small{color:var(--muted)}
+:root[data-theme="light"] .contact-editorial .contact-editorial-foot{border-color:var(--line);color:var(--subtle)}
