@@ -888,3 +888,45 @@
 :root[data-theme="light"] .contact-editorial .contact-link-copy strong{color:var(--ink)}
 :root[data-theme="light"] .contact-editorial .contact-link-copy small{color:var(--muted)}
 :root[data-theme="light"] .contact-editorial .contact-editorial-foot{border-color:var(--line);color:var(--subtle)}
+
+
+/* TASA Orbiter heading rhythm — remove the overly tight Manrope-era tracking */
+:root{
+  --display:"TASA Orbiter",sans-serif;
+  --body:"TASA Orbiter",sans-serif;
+}
+.wordmark{letter-spacing:-.045em}
+.hero h1{
+  letter-spacing:-.045em;
+  line-height:1.04;
+  font-weight:700;
+  max-width:790px;
+}
+.section-heading h2{
+  letter-spacing:-.035em;
+  line-height:1.08;
+  font-weight:700;
+}
+.about-lead p{
+  letter-spacing:-.025em;
+  line-height:1.34;
+  font-weight:600;
+}
+.experience-title-row h3,
+.education-card h3{
+  letter-spacing:-.02em;
+  line-height:1.25;
+}
+.project-info h3,
+.learning-content h3{
+  letter-spacing:-.025em;
+  line-height:1.2;
+  font-weight:700;
+}
+.learning-symbol{letter-spacing:-.045em}
+.puer-wordmark{letter-spacing:-.055em}
+.visibilio-wordmark{letter-spacing:-.035em}
+@media(max-width:700px){
+  .hero h1{letter-spacing:-.04em;line-height:1.06}
+  .section-heading h2{letter-spacing:-.025em;line-height:1.1}
+}
